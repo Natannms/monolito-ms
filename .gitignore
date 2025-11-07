@@ -1,0 +1,40 @@
+# Go build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Coverage / build
+coverage/
+*.coverprofile
+dist/
+build/
+
+# Air (auto-reload) temporários
+tmp/
+.tmp/
+
+# Logs
+*.log
+logs/
+
+# Configs sensíveis
+.env
+.env.*
+
+# Uploads locais (não versionar)
+storage/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Docker (se criar dados locais)
+docker-data/
